@@ -1,0 +1,10 @@
+{
+  "extraKnownMarketplaces": {
+    "claude-stack": {
+      "source": { "source": "github", "repo": "hollyone007-a11y/Novy" }
+    }
+  },
+  "enabledPlugins": {
+    "aitmpl-stack@claude-stack": true
+  }
+}
